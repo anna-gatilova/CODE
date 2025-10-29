@@ -1,0 +1,9 @@
+x = int(input())
+a = x // 100       
+b = (x % 100) // 10  
+c = x % 10     
+s = a+b+c
+if s % 2 == 0:
+    print("True")
+else:
+    print("False")

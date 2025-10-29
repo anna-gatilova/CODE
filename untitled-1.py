@@ -1,0 +1,5 @@
+a = float(input())
+b = float(input())
+c = float(input())
+is_scalene = (a!=b) and (b!=c) and (a!=c)
+print(is_scalene)
